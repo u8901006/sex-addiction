@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>性成癎研究文獻日報 · 2026-12-18</title>
+<style>
+:root{--bg:#f6f1e8;--surface:#fffaf2;--line:#d8c5ab;--text:#2b2118;--muted:#766453;--accent:#8c4f2b;--accent-soft:#ead2bf;--card-bg:color-mix(in srgb,var(--surface) 92%,white)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at top,#fff6ea 0,var(--bg) 55%,#ead8c6 100%);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Helvetica Neue",Arial,sans-serif;min-height:100vh;line-height:1.7}
+.wrap{max-width:880px;margin:0 auto;padding:32px 20px 64px}
+.header{text-align:center;padding:48px 0 32px;animation:fadeDown .6s ease}
+.logo{font-size:56px;margin-bottom:12px}
+h1{font-size:28px;font-weight:700;margin-bottom:4px}
+.subtitle{color:var(--accent);font-size:14px;margin-bottom:20px;font-weight:500}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.badge{display:inline-block;padding:5px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.badge.date-badge{background:var(--accent-soft);color:var(--accent)}
+.badge.count-badge{background:#e2ddd4;color:var(--muted)}
+.card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:28px;margin-bottom:20px;animation:fadeUp .6s ease both}
+.card h2{font-size:20px;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.summary-text{font-size:15px;line-height:1.9;color:var(--text)}
+.section-title{font-size:22px;font-weight:700;margin:36px 0 20px;padding-left:4px;display:flex;align-items:center;gap:10px}
+.pick-card{background:var(--card-bg);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:16px;padding:24px;margin-bottom:18px;animation:fadeUp .5s ease both}
+.pick-header{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.rank{width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;flex-shrink:0}
+.pick-title{font-size:17px;font-weight:600;flex:1;min-width:0}
+.pick-journal{font-size:13px;color:var(--muted)}
+.util-badge{padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700;color:#fff}
+.pico-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;margin:14px 0}
+.pico-item{font-size:13px;line-height:1.5}
+.pico-label{color:var(--accent);font-weight:700;margin-right:4px}
+.pick-summary{font-size:14px;line-height:1.8;margin:12px 0;color:var(--text)}
+.pick-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tag{padding:3px 10px;border-radius:10px;font-size:11px;background:var(--accent-soft);color:var(--accent);font-weight:500}
+.paper-card{background:var(--card-bg);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px;animation:fadeUp .5s ease both}
+.paper-title{font-size:15px;font-weight:600;margin-bottom:4px}
+.paper-meta{font-size:12px;color:var(--muted);margin-bottom:8px}
+.paper-summary{font-size:13px;line-height:1.7;color:var(--text)}
+.topic-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:14px}
+.topic-label{width:120px;text-align:right;flex-shrink:0;color:var(--text);font-weight:500}
+.topic-bar-wrap{flex:1;height:22px;background:var(--accent-soft);border-radius:6px;overflow:hidden}
+.topic-bar{height:100%;background:var(--accent);border-radius:6px;transition:width .5s ease;min-width:2px}
+.topic-count{font-size:12px;color:var(--muted);width:28px;text-align:right;flex-shrink:0}
+.kw-wrap{display:flex;flex-wrap:wrap;gap:8px}
+.kw{padding:5px 14px;background:var(--accent-soft);color:var(--accent);border-radius:14px;font-size:13px;font-weight:500}
+.clinic-banner{margin-top:40px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:16px;text-align:center;font-size:14px;line-height:2.2}
+.clinic-banner a{color:var(--accent);text-decoration:none;font-weight:600}
+.clinic-banner a:hover{text-decoration:underline}
+footer{text-align:center;font-size:12px;color:var(--muted);margin-top:40px;line-height:1.8}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+.empty{text-align:center;padding:60px 20px;color:var(--muted);font-size:15px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){
+  .wrap{padding:16px 12px 40px}
+  .pico-grid{grid-template-columns:1fr}
+  .topic-label{width:80px;font-size:12px}
+  .pick-card,.card{padding:18px;border-radius:16px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="header">
+  <div class="logo">🔬</div>
+  <h1>Sex Addiction Research</h1>
+  <p class="subtitle">性成癎研究文獻日報</p>
+  <div class="badges">
+    <span class="badge date-badge">📅 2026年12月18日（週五）</span>
+    <span class="badge count-badge">📄 2 篇文獻</span>
+  </div>
+</header>
+<section class="card"><h2>📊 今日文獻趨勢</h2><p class="summary-text">今日文獻聚焦於性成癎行為在不同族群中的心理機制與自然病程。第一項研究運用網絡分析，釐清性小眾男性中內化同性戀負向情感、強迫性性行為與性風險行為三者的路徑關係，發現內化同性戀負向情感透過強迫性性行為間接影響風險行為。第二項研究為波蘭成人具代表性的縱向追蹤，發現問題性色情使用（PPU）自發緩解率達 26.8%，且自控力為預測緩解的關鍵保護因子，情緒調節困難與盡責性透過 PPU 間接影響心理健康。兩研究均強調自我調節與少數群體壓力在性成癎機制中的核心角色。</p></section><h2 class="section-title">⭐ 本日精選</h2><div class="pick-card" style="animation-delay:0s">
+  <div class="pick-header">
+    <span class="rank">1</span>
+    <span class="pick-title">Problematic Pornography Use in a Representative Sample of Polish Adults: Predictors, Spontaneous Remission, and Gender Differences.</span>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap">
+    <span class="pick-journal">Archives of sexual behavior</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43199752/" target="_blank" style="font-size:12px;color:var(--accent)">PubMed ↗</a>
+    <span class="util-badge" style="background:#5a7a3a">臨床價值：高</span>
+  </div>
+  <div class="pico-grid">
+    <div class="pico-item"><span class="pico-label">P</span>波蘭具代表性成人樣本 (N=1,182)</div>
+    <div class="pico-item"><span class="pico-label">I</span>無介入（觀察 PPU 自然病程）</div>
+    <div class="pico-item"><span class="pico-label">C</span>基線符合 PPU 篩選標準者 vs 不符合者；緩解組 vs 持續組</div>
+    <div class="pico-item"><span class="pico-label">O</span>PPU 發生率、自發緩解率、預測因子（自控力等）、心理健康結果</div>
+  </div>
+  <p class="pick-summary">這項縱向研究追蹤 1,182 名波蘭成人，基線 PPU 盛行率 21.7%，追蹤期 26.8% 達成自發緩解。羅吉斯迴歸顯示情緒調節困難、經驗性迴避、基本心理需求滿足度低、宜人性與盡責性低、自控力低預測 PPU。關鍵發現：自控力為唯一強健預測自發緩解的因子（機會比 &gt;3），在男性達顯著。中介分析顯示 PPU 部分中介情緒調節困難與盡責性對幸福感/生活滿意度的影響。緩解組孤獨感與憂鬱症狀顯著下降。研究凸顯自控力為自然緩解的關鍵彈性機制，並確認情感與自我調節程序在 PPU 病理機轉中的核心地位。</p>
+  <div class="pick-tags"><span class="tag">PPU色情內容</span><span class="tag">流行病學</span><span class="tag">神經生物學</span><span class="tag">心理治療</span><span class="tag">性別文化</span></div>
+</div><div class="pick-card" style="animation-delay:0.08s">
+  <div class="pick-header">
+    <span class="rank">2</span>
+    <span class="pick-title">Integrating Research on Sexual Risk Behavior, Compulsive Sexual Behavior, and Internalized Homonegativity Among Sexual Minority Men: A Network Analytic Approach.</span>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap">
+    <span class="pick-journal">Archives of sexual behavior</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43199754/" target="_blank" style="font-size:12px;color:var(--accent)">PubMed ↗</a>
+    <span class="util-badge" style="background:#9f7a2e">臨床價值：中</span>
+  </div>
+  <div class="pico-grid">
+    <div class="pico-item"><span class="pico-label">P</span>289 名性小眾男性（主要透過 Grindr 招募）</div>
+    <div class="pico-item"><span class="pico-label">I</span>無介入（橫斷面網絡分析）</div>
+    <div class="pico-item"><span class="pico-label">C</span>CSB、SRB、IH 三構念之雙變量與網絡關聯模型</div>
+    <div class="pico-item"><span class="pico-label">O</span>CSB 與 SRB 正相關、IH 與 CSB 正相關、IH 與 SRB 無直接相關</div>
+  </div>
+  <p class="pick-summary">研究以網絡分析整合性小眾男性三大構念關係：強迫性性行為（CSB）、性風險行為（SRB）、內化同性戀負向情感（IH）。結果顯示 CSB 與 SRB 正相關、IH 與 CSB 正相關，但 IH 與 SRB 無直接關聯。網絡模型控制共享變異後仍保持此模式，提示 IH 與 SRB 可能透過獨立路徑汇聚於 CSB：IH 經由少數群體壓力驅動 CSB，SRB 則可能反映衝動調節缺陷。作者建議未來縱向研究驗證雙路徑模型，並擴展至其他性別少數族群。樣本較小且為橫斷面，結論需謹慎解讀。</p>
+  <div class="pick-tags"><span class="tag">CSBD診斷分類</span><span class="tag">創傷依附</span><span class="tag">精神共病</span><span class="tag">HIV/STI風險</span><span class="tag">社會文化批判</span><span class="tag">性別文化</span></div>
+</div><section class="card"><h2>📈 主題分佈</h2><div class="topic-row">
+  <span class="topic-label">性別文化</span>
+  <div class="topic-bar-wrap"><div class="topic-bar" style="width:100%"></div></div>
+  <span class="topic-count">2</span>
+</div><div class="topic-row">
+  <span class="topic-label">PPU色情內容</span>
+  <div class="topic-bar-wrap"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-label">流行病學</span>
+  <div class="topic-bar-wrap"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-label">神經生物學</span>
+  <div class="topic-bar-wrap"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-label">心理治療</span>
+  <div class="topic-bar-wrap"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-label">CSBD診斷分類</span>
+  <div class="topic-bar-wrap"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-label">創傷依附</span>
+  <div class="topic-bar-wrap"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-label">精神共病</span>
+  <div class="topic-bar-wrap"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-label">HIV/STI風險</span>
+  <div class="topic-bar-wrap"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">1</span>
+</div><div class="topic-row">
+  <span class="topic-label">社會文化批判</span>
+  <div class="topic-bar-wrap"><div class="topic-bar" style="width:50%"></div></div>
+  <span class="topic-count">1</span>
+</div></section><section class="card"><h2>🏷️ 關鍵字</h2><div class="kw-wrap"><span class="kw">問題性色情使用</span><span class="kw">強迫性性行為</span><span class="kw">自發緩解</span><span class="kw">自控力</span><span class="kw">情緒調節</span><span class="kw">內化同性戀負向情感</span><span class="kw">少數群體壓力</span><span class="kw">性風險行為</span><span class="kw">網絡分析</span><span class="kw">縱向研究</span><span class="kw">性小眾男性</span><span class="kw">心理健康</span><span class="kw">波蘭樣本</span><span class="kw">性別差異</span><span class="kw">彈性機制</span></div></section>
+<div class="clinic-banner">
+  <p>🏠 <a href="https://www.leepsyclinic.com/">李政洋身心診所首頁</a></p>
+  <p>📨 <a href="https://blog.leepsyclinic.com/">訂閱電子報</a></p>
+  <p>☕ <a href="https://buymeacoffee.com/CYlee">Buy me a coffee</a></p>
+</div>
+<footer>
+  <p>Powered by PubMed + NVIDIA Nemotron · <a href="https://github.com/u8901006/sex-addiction">GitHub</a></p>
+  <p style="margin-top:4px">數據來源：PubMed E-Utilities · AI 分析：nvidia/nemotron-3-ultra-550b-a55b</p>
+</footer>
+</div>
+</body>
+</html>
